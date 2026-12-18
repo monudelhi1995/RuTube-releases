@@ -1,0 +1,131 @@
+/* RuTube additions on top of the shared RuMusic site styles. */
+.ru-platforms.ru-four {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+@media (max-width: 900px) {
+  .ru-platforms.ru-four {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 560px) {
+  .ru-platforms.ru-four {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Hero: a TV playing a video, no ads, with a SponsorBlock skip toast. */
+.rt-stage {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  gap: 0;
+}
+.rt-tv {
+  width: min(100%, 620px);
+  aspect-ratio: 16 / 9;
+  border-radius: 22px;
+  padding: 12px;
+  background: #140303;
+  box-shadow: 0 40px 80px -30px #000c, inset 0 0 0 1px #5c1616;
+}
+.rt-stand {
+  width: 32%;
+  height: 14px;
+  margin-top: -2px;
+  border-radius: 0 0 14px 14px;
+  background: #140303;
+  box-shadow: inset 0 0 0 1px #5c1616;
+}
+.rt-screen {
+  position: relative;
+  height: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse 70% 80% at 30% 35%, #ffb38a 0%, #fe9264 30%, transparent 60%),
+    radial-gradient(ellipse 60% 70% at 80% 70%, #c2410c 0%, transparent 65%),
+    linear-gradient(135deg, #7a2418, #2b0707);
+}
+.rt-screen::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, #000b 0%, transparent 45%);
+}
+.rt-bigplay {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 22%;
+  aspect-ratio: 1;
+  z-index: 1;
+  color: #3a0b06;
+  background: #fe9264;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 10px 30px #0008;
+}
+.rt-bigplay svg {
+  width: 44%;
+  height: 44%;
+  margin-left: 6%;
+}
+.rt-bar {
+  position: absolute;
+  z-index: 1;
+  left: 4%;
+  right: 4%;
+  bottom: 7%;
+  display: grid;
+  gap: 8px;
+  color: #fff1ec;
+  font-size: clamp(10px, 1.3vw, 14px);
+}
+.rt-bar b {
+  font-size: clamp(12px, 1.6vw, 18px);
+}
+.rt-track {
+  height: 5px;
+  border-radius: 3px;
+  background: linear-gradient(to right, #fe9264 0 38%, #fff3 38% 52%, #fff1ec55 52%);
+}
+.rt-track-legend {
+  display: flex;
+  justify-content: space-between;
+  opacity: 0.85;
+}
+.rt-toast {
+  position: absolute;
+  z-index: 2;
+  top: 7%;
+  right: 4%;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: #2b0707e6;
+  color: #fff1ec;
+  font-size: clamp(10px, 1.25vw, 13px);
+  box-shadow: 0 6px 18px #0007;
+}
+.rt-toast i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #4ade80;
+}
+.rt-noads {
+  position: absolute;
+  z-index: 2;
+  top: 7%;
+  left: 4%;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: #fe9264;
+  color: #3a0b06;
+  font-weight: 800;
+  font-size: clamp(10px, 1.25vw, 13px);
+  letter-spacing: 0.04em;
+}

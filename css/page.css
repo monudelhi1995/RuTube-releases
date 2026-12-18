@@ -1,0 +1,458 @@
+/* Page layout. */
+.rumusic em {
+  color: var(--sc-accent);
+}
+.ru-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px 64px;
+  flex-wrap: wrap;
+  margin-bottom: clamp(40px, 5vw, 72px);
+}
+.ru-heading h2 {
+  font-size: clamp(44px, 5.4vw, 84px);
+}
+.ru-heading p {
+  max-width: 44ch;
+  color: var(--sc-ink-soft);
+  font-size: 15px;
+}
+.ru-small {
+  font-size: 12px;
+  color: var(--sc-ink-soft);
+}
+.ru-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 16px;
+  display: grid;
+  place-items: center;
+  background: var(--ru-peach);
+  color: var(--ru-on-peach);
+  font-size: 24px;
+  flex: none;
+}
+
+/* Hero */
+.ru-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 40px;
+  min-height: min(calc(100svh - var(--header-h)), 920px);
+  padding: 32px var(--sc-gutter) 80px;
+  background:
+    radial-gradient(ellipse 60% 70% at 76% 50%, #7a2418 0%, #4a0f0f 45%, transparent 75%),
+    var(--sc-canvas);
+}
+.ru-hero-word {
+  position: absolute;
+  left: -0.04em;
+  bottom: -0.2em;
+  z-index: -1;
+  font-family: var(--sc-font-display);
+  font-size: clamp(180px, 29vw, 500px);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  color: transparent;
+  -webkit-text-stroke: 1px #6b2620;
+  user-select: none;
+}
+.ru-hero .eyebrow {
+  color: var(--ru-peach);
+  margin-bottom: 22px;
+}
+.ru-hero h1 {
+  font-size: clamp(84px, 11.5vw, 180px);
+  line-height: 0.85;
+}
+.ru-lead {
+  margin-top: 26px;
+  max-width: 30ch;
+  font-size: clamp(17px, 1.5vw, 21px);
+  line-height: 1.5;
+}
+.ru-downloads {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 36px;
+}
+.ru-downloads .button,
+.ru-card .button {
+  justify-content: flex-start;
+  gap: 12px;
+  font-size: 13px;
+}
+.ru-note {
+  margin-top: 18px;
+  font-size: 13px;
+  color: var(--sc-ink-soft);
+}
+.ru-source {
+  margin-top: 28px;
+}
+
+/* Platform strip */
+.ru-platforms {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-block: 1px solid #5c1616;
+}
+.ru-platforms > div {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  column-gap: 18px;
+  align-items: center;
+  padding: 32px var(--sc-gutter);
+}
+.ru-platforms > div + div {
+  border-left: 1px solid #5c1616;
+}
+.ru-platforms h2 {
+  font-size: 28px;
+}
+.ru-platforms p {
+  grid-column: 2;
+  font-size: 13px;
+  color: var(--sc-ink-soft);
+}
+.ru-platforms .ru-icon {
+  grid-row: span 2;
+}
+
+/* Tour */
+.ru-tour-rail {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 32px;
+}
+.ru-tour figure {
+  display: grid;
+  justify-items: center;
+  gap: 28px;
+}
+.ru-tour .ru-phone {
+  --w: min(300px, 26vw);
+}
+.ru-tour figcaption {
+  max-width: 300px;
+}
+.ru-tour h3,
+.ru-card h3,
+.ru-feature-grid h3 {
+  font-family: var(--sc-font-display);
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1;
+}
+.ru-tour figcaption p {
+  margin-top: 10px;
+  font-size: 14px;
+  color: var(--sc-ink-soft);
+}
+
+/* Desktop */
+.ru-pc {
+  background: linear-gradient(180deg, transparent, #3d0d0d 40%, transparent);
+}
+.ru-pc .ru-desktop {
+  max-width: 1240px;
+  margin-inline: auto;
+}
+
+/* Features */
+.ru-feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr));
+  gap: 16px;
+}
+.ru-feature-grid > div,
+.ru-card {
+  padding: 28px;
+  border-radius: 28px;
+  background: var(--sc-surface);
+  border: 1px solid #5c1616;
+}
+.ru-feature-grid h3 {
+  font-size: 24px;
+  margin-top: 22px;
+}
+.ru-feature-grid p {
+  margin-top: 10px;
+  font-size: 14px;
+  color: var(--sc-ink-soft);
+}
+
+/* Car */
+.ru-drive {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: clamp(40px, 6vw, 96px);
+  align-items: center;
+}
+.ru-drive-copy h2 {
+  font-size: clamp(44px, 5vw, 76px);
+}
+.ru-drive-copy > p {
+  margin-top: 24px;
+  color: var(--sc-ink-soft);
+  font-size: 15px;
+}
+.ru-steps {
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: step;
+  display: grid;
+  gap: 16px;
+  font-size: 14px;
+}
+.ru-steps li {
+  counter-increment: step;
+  position: relative;
+  min-height: 32px;
+  padding: 4px 0 0 46px;
+}
+.ru-steps li::before {
+  content: counter(step);
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--ru-card);
+  color: var(--ru-peach);
+  font-weight: 800;
+}
+
+/* Install */
+.ru-install-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr));
+  gap: 16px;
+}
+.ru-card {
+  display: grid;
+  align-content: start;
+  justify-items: start;
+  gap: 18px;
+  padding: clamp(28px, 4vw, 48px);
+}
+.ru-card h3 {
+  font-size: 36px;
+}
+.ru-card .ru-steps {
+  margin: 0 0 8px;
+}
+
+/* FAQ */
+.ru-faq h2 {
+  font-size: clamp(44px, 5vw, 76px);
+  margin-bottom: 32px;
+}
+.ru-faq-list {
+  display: grid;
+  gap: 10px;
+  max-width: 880px;
+}
+.ru-faq details {
+  border-radius: 20px;
+  background: var(--sc-surface);
+  border: 1px solid #5c1616;
+}
+.ru-faq summary {
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 20px 24px;
+  font-weight: 800;
+}
+.ru-faq summary::-webkit-details-marker {
+  display: none;
+}
+.ru-faq summary::after {
+  content: "+";
+  color: var(--ru-peach);
+  font-size: 22px;
+  line-height: 1;
+}
+.ru-faq details[open] summary::after {
+  content: "−";
+}
+.ru-faq summary:focus-visible {
+  outline-offset: 2px;
+  border-radius: 20px;
+}
+.ru-faq details p {
+  padding: 0 24px 22px;
+  color: var(--sc-ink-soft);
+  font-size: 14px;
+}
+.ru-faq details a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Footer area */
+.ru-end {
+  border-top: 1px solid #5c1616;
+  padding-block: 40px;
+}
+.ru-legal {
+  max-width: 80ch;
+}
+
+@media (max-width: 1100px) {
+  .ru-hero {
+    grid-template-columns: 1fr;
+    padding-top: 40px;
+  }
+  .ru-drive {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 900px) {
+  .ru-tour-rail {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    gap: 24px;
+    margin-inline: calc(-1 * var(--sc-gutter));
+    padding: 0 var(--sc-gutter) 20px;
+    scrollbar-color: #8c3b33 transparent;
+    scrollbar-width: thin;
+  }
+  .ru-tour figure {
+    scroll-snap-align: center;
+    flex: none;
+  }
+  .ru-tour .ru-phone {
+    --w: 260px;
+  }
+  .ru-platforms {
+    grid-template-columns: 1fr;
+  }
+  .ru-platforms > div + div {
+    border-left: 0;
+    border-top: 1px solid #5c1616;
+  }
+  .ru-platforms > div {
+    padding-block: 22px;
+  }
+}
+@media (max-width: 700px) {
+  .ru-downloads .button {
+    flex: 1 1 100%;
+    justify-content: center;
+  }
+}
+
+/* Android Auto guide */
+.ru-aa-steps {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: aa;
+}
+.ru-aa-steps li {
+  counter-increment: aa;
+  padding: 14px 14px 22px;
+  border-radius: 24px;
+  background: var(--sc-surface);
+  border: 1px solid #5c1616;
+}
+.ru-aa-steps img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+}
+.ru-aa-steps h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 18px;
+  font-family: var(--sc-font-display);
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1;
+}
+.ru-aa-steps h3::before {
+  content: counter(aa);
+  flex: none;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--ru-peach);
+  color: var(--ru-on-peach);
+  font-family: var(--sc-font-text);
+  font-size: 13px;
+  font-weight: 800;
+}
+.ru-aa-steps p,
+.ru-aa-after p {
+  margin-top: 10px;
+  font-size: 13px;
+  color: var(--sc-ink-soft);
+}
+.ru-aa-steps b,
+.ru-aa-after b {
+  color: var(--sc-ink);
+}
+.ru-aa-after {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 16px 48px;
+  margin-top: 48px;
+}
+.ru-aa-after h3 {
+  font-family: var(--sc-font-display);
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1;
+}
+.ru-drive-copy > .button {
+  margin-top: 28px;
+}
+.ru-drive-copy > p + p {
+  margin-top: 14px;
+}
+.ru-faq details a {
+  color: var(--ru-peach);
+}
+@media (max-width: 1100px) {
+  .ru-aa-steps {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (max-width: 700px) {
+  .ru-aa-steps {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    margin-inline: calc(-1 * var(--sc-gutter));
+    padding: 0 var(--sc-gutter) 16px;
+    scrollbar-color: #8c3b33 transparent;
+    scrollbar-width: thin;
+  }
+  .ru-aa-steps li {
+    flex: 0 0 72%;
+    scroll-snap-align: center;
+  }
+}
