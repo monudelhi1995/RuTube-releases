@@ -1,6 +1,6 @@
 # RuTube
 
-A free, ad-free video player for YouTube on **Android phones, Android TV / Google TV, Mac and Windows**. No ads, SponsorBlock, background play, picture-in-picture and downloads.
+A free, ad-free video player for YouTube on **Android phones, iPhone, Android TV / Google TV, Mac and Windows**. No ads, SponsorBlock, background play, picture-in-picture and downloads.
 
 **Website:** https://monudelhi1995.github.io/RuTube-releases/
 
@@ -9,6 +9,7 @@ A free, ad-free video player for YouTube on **Android phones, Android TV / Googl
 | | |
 |---|---|
 | Android 8.0+ (phone and Android TV / Google TV) | [RuTube.apk](https://github.com/monudelhi1995/RuTube-releases/releases/latest/download/RuTube.apk) |
+| iPhone (iOS 17.4+, install with Sideloadly or AltStore) | [RuTube.ipa](https://github.com/monudelhi1995/RuTube-releases/releases/latest/download/RuTube.ipa) |
 | Windows 10 / 11 | [RuTube-Setup.exe](https://github.com/monudelhi1995/RuTube-releases/releases/latest/download/RuTube-Setup.exe) |
 | Mac (Apple silicon, macOS 13+) | [RuTube-macos-arm64.dmg](https://github.com/monudelhi1995/RuTube-releases/releases/latest/download/RuTube-macos-arm64.dmg) |
 | Source code | [RuTube-source.zip](https://github.com/monudelhi1995/RuTube-releases/releases/latest/download/RuTube-source.zip) |

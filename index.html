@@ -4,10 +4,10 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#2a0707" />
-    <title>RuTube: ad-free video player for Android, Android TV, Mac &amp; Windows</title>
+    <title>RuTube: ad-free video player for Android, iPhone, Android TV, Mac &amp; Windows</title>
     <meta
       name="description"
-      content="RuTube is a free, ad-free video player for YouTube on Android phones, Android TV, Google TV, Mac and Windows. No ads, SponsorBlock, background play, picture-in-picture and downloads."
+      content="RuTube is a free, ad-free video player for YouTube on Android phones, iPhone, Android TV, Google TV, Mac and Windows. No ads, SponsorBlock, background play, picture-in-picture and downloads."
     />
     <meta property="og:site_name" content="RuTube" />
     <meta property="og:title" content="RuTube: ad-free videos on your phone, TV, Mac and PC" />
@@ -66,7 +66,7 @@
         <div class="ru-hero-copy">
           <p class="eyebrow">
             <span class="ru-eq" aria-hidden="true"><i></i><i></i><i></i></span>
-            FOR ANDROID, TV, MAC &amp; WINDOWS
+            FOR ANDROID, IPHONE, TV, MAC &amp; WINDOWS
           </p>
           <h1 id="ru-title">RU<em>TUBE</em></h1>
           <p class="ru-lead">
@@ -80,11 +80,14 @@
               ><svg aria-hidden="true"><use href="./img/icons.svg#download" /></svg>Download for Windows</a
             ><a class="button button-light" href="https://github.com/monudelhi1995/RuTube-releases/releases/latest/download/RuTube-macos-arm64.dmg"
               ><svg aria-hidden="true"><use href="./img/icons.svg#download" /></svg>Download for Mac</a
+            ><a class="button button-light" href="#iphone"
+              ><svg aria-hidden="true"><use href="./img/icons.svg#phone" /></svg>Get it on iPhone</a
             >
           </div>
           <p class="ru-note">
             Free. No ads. Android 8.0 or newer, phones and Android TV / Google TV (APK, 207 MB) ·
-            Windows 10 and 11 (installer, 127 MB) · Mac with Apple silicon, macOS 13 or newer (DMG, 127 MB).
+            Windows 10 and 11 (installer, 127 MB) · Mac with Apple silicon, macOS 13 or newer (DMG, 127 MB) ·
+            iPhone, iOS 17.4 or newer (IPA, 57 MB).
           </p>
           <a class="text-link ru-source" href="https://github.com/monudelhi1995/RuTube-releases/releases/latest"
             >All releases and source code <span aria-hidden="true">↗</span></a
@@ -111,7 +114,7 @@
         <div>
           <span class="ru-icon"><svg class="ru-i"><use href="./img/icons.svg#phone" /></svg></span>
           <h2>Phone</h2>
-          <p>Background play with the screen off, picture-in-picture and downloads.</p>
+          <p>Android and iPhone: background play with the screen off, picture-in-picture and downloads.</p>
         </div>
         <div>
           <span class="ru-icon"><svg class="ru-i"><use href="./img/icons.svg#tv" /></svg></span>
@@ -234,6 +237,40 @@
               LG TVs can't install Android apps.
             </p>
           </div>
+          <div class="ru-card" id="iphone">
+            <span class="ru-icon"><svg class="ru-i"><use href="./img/icons.svg#phone" /></svg></span>
+            <h3>iPhone</h3>
+            <ol class="ru-steps">
+              <li>
+                <b>Registered iPhone:</b> open this page in <b>Safari</b> on the iPhone and tap
+                <b>Install on iPhone</b>, then <b>Install</b>. The app appears on your home screen.
+              </li>
+              <li>
+                <b>Not registered yet?</b> Open <b>udid.tech</b> in Safari, copy your iPhone's UDID
+                and send it to us. Once it's added, the install button works for you.
+              </li>
+              <li>
+                <b>Or sideload it:</b> download the IPA and install it with <b>Sideloadly</b> or
+                <b>AltStore</b> using your own Apple ID.
+                <a href="#sideload">See the step-by-step guide</a>.
+              </li>
+            </ol>
+            <a
+              class="button button-primary"
+              href="itms-services://?action=download-manifest&amp;url=https://monudelhi1995.github.io/RuTube-releases/ios/manifest.plist"
+              ><svg aria-hidden="true"><use href="./img/icons.svg#download" /></svg
+              >Install on iPhone</a
+            >
+            <a class="button button-light" href="https://github.com/monudelhi1995/RuTube-releases/releases/latest/download/RuTube.ipa"
+              ><svg aria-hidden="true"><use href="./img/icons.svg#download" /></svg>Download IPA · 57 MB</a
+            >
+            <p class="ru-small">
+              iPhone and iPad, iOS 17.4 or newer. On first open, iOS may ask you to turn on
+              <b>Settings → Privacy &amp; Security → Developer Mode</b> for sideloaded copies.
+              With a free Apple ID, Sideloadly or AltStore re-sign the app every 7 days. Casting to
+              DLNA TVs isn't available on iPhone.
+            </p>
+          </div>
           <div class="ru-card">
             <span class="ru-icon"><svg class="ru-i"><use href="./img/icons.svg#desktop" /></svg></span>
             <h3>Mac</h3>
@@ -267,6 +304,60 @@
             >
             <p class="ru-small">Windows 10 and 11, 64-bit.</p>
           </div>
+        </div>
+        <div class="ru-card" id="sideload" style="margin-top: 16px">
+          <span class="ru-icon"><svg class="ru-i"><use href="./img/icons.svg#phone" /></svg></span>
+          <h3>How to sideload RuTube on iPhone</h3>
+          <p>
+            <b>Sideloading</b> means installing an app from a file instead of from the App Store.
+            A free program called <b>Sideloadly</b> signs <b>RuTube.ipa</b> with your own Apple ID
+            and puts it on your iPhone. It doesn't jailbreak your phone, and you need no developer
+            account, just a computer and a cable.
+          </p>
+          <ol class="ru-steps">
+            <li>
+              On your computer, install <b>Sideloadly</b> from
+              <a href="https://sideloadly.io" target="_blank" rel="noopener noreferrer">sideloadly.io</a>.
+              On Windows you also need <b>iTunes</b> and <b>iCloud</b> from apple.com, not the
+              Microsoft Store versions. On a Mac, nothing else is needed.
+            </li>
+            <li>Download <b>RuTube.ipa</b> with the button below.</li>
+            <li>Plug the iPhone into the computer with a cable, unlock it and tap <b>Trust</b> on the phone.</li>
+            <li>
+              Open Sideloadly. Check that your iPhone is picked in the device list, drag RuTube.ipa
+              into the window, type your Apple ID email and click <b>Start</b>. Enter your Apple ID
+              password, and the code Apple sends you, when asked.
+            </li>
+            <li>Wait until Sideloadly says <b>Done</b>. RuTube now shows on the home screen.</li>
+            <li>
+              On the iPhone, go to <b>Settings → General → VPN &amp; Device Management</b>, tap your
+              Apple ID under <b>Developer App</b> and tap <b>Trust</b>.
+            </li>
+            <li>
+              If the app says Developer Mode is needed, go to
+              <b>Settings → Privacy &amp; Security → Developer Mode</b>, turn it on, restart the phone
+              and tap <b>Turn On</b> when it asks after the restart.
+            </li>
+            <li>Open RuTube and play a video.</li>
+          </ol>
+          <a class="button button-primary" href="https://github.com/monudelhi1995/RuTube-releases/releases/latest/download/RuTube.ipa"
+            ><svg aria-hidden="true"><use href="./img/icons.svg#download" /></svg>Download IPA · 57 MB</a
+          >
+          <a
+            class="button button-light"
+            href="https://www.youtube.com/watch?v=95yLn3hOl7Y"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><svg aria-hidden="true"><use href="./img/icons.svg#video" /></svg
+            >Watch a video guide on YouTube</a
+          >
+          <p class="ru-small">
+            With a free Apple ID the app stops opening after 7 days: plug in and click
+            <b>Start</b> in Sideloadly again (your subscriptions and history stay). A free Apple ID
+            can have up to 3 sideloaded apps at once. To update RuTube, sideload the new RuTube.ipa
+            the same way. Your password goes only to Apple. The video is a general Sideloadly guide;
+            use RuTube.ipa wherever it uses its example file.
+          </p>
         </div>
       </section>
 
@@ -311,7 +402,8 @@
             <summary>Why does my phone, TV or PC warn me before installing?</summary>
             <p>
               RuTube is installed directly instead of from an app store, so Android, Windows and
-              macOS ask you to confirm. The files come from the RuTube release page on GitHub.
+              macOS ask you to confirm, and on iPhone it is installed with Sideloadly or AltStore unless
+              your iPhone is registered. The files come from the RuTube release page on GitHub.
             </p>
           </details>
           <details>
